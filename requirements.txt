@@ -1,0 +1,23 @@
+# ============================================================
+# requirements.txt - the Python libraries this project needs
+# Installed automatically by SETUP.bat (or: pip install -r requirements.txt)
+# Versions are fixed on purpose: the saved model (models/*.pkl) was made with exactly
+# these versions, so the same versions give exactly the same predictions.
+# Python 3.10 is recommended (3.11 and 3.12 also work).
+# ============================================================
+pandas==2.3.3            # tables
+numpy==2.2.6             # numbers
+pyarrow==25.0.1          # reads/writes the .parquet data file
+matplotlib==3.10.9       # charts
+seaborn==0.13.2          # simple charts in the notebook
+notebook==7.6.5          # Jupyter, to open Flight_Delay_Project.ipynb
+scipy==1.15.3            # statistics (t-test)
+scikit-learn==1.7.2      # matching (PSM), calibration, scores
+statsmodels==0.15.0      # regression for Difference-in-Differences
+lightgbm==4.7.0          # the delay prediction model
+shap==0.49.1             # explains each prediction
+mlflow==3.17.2           # experiment log
+evidently==0.7.23        # drift report
+streamlit==1.65.0        # the demo website
+pyspark==3.5.3           # Step 1 only (also needs Java 17)
+pytest==9.1.1            # the automatic checks

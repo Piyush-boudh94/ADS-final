@@ -1,0 +1,15 @@
+check,value
+rows (flights),193988
+columns (variables),66
+duplicate rows,0
+flights with weather attached (%),99.85
+"cancelled flights (kept, flagged)",6004
+"diverted flights (kept, flagged)",994
+previous flight landed where this one leaves (%),97.25
+negative turnaround gap = plane swap (% of legs with a gap),3.69
+missing ArrDelay (%),3.61
+missing Tail_Number (%),0.45
+missing Prev_Flight_ArrDelay (%),21.77
+missing Turnaround_Buffer_Mins (%),23.39
+missing tmpf (%),0.15
+missing vsby (%),0.15

@@ -1,0 +1,9 @@
+# Streamlit settings for the demo
+[browser]
+gatherUsageStats = false   # do not send usage statistics
+
+[theme]
+base = "light"
+
+[server]
+headless = true            # START_DEMO.bat opens the browser itself

@@ -1,0 +1,44 @@
+# Python environment and caches (rebuilt with pip install -r requirements.txt)
+venv/
+__pycache__/
+.pytest_cache/
+
+# Data: only these are shared, so anyone who clones the repo can run everything:
+#   data/ssot.parquet                  - the joined table (the app and steps 2-5 need it)
+#   data/raw/asos.csv                  - weather
+#   data/raw/T_ONTIME_REPORTING.zip    - flights (zipped: the .csv is over GitHub's 100 MB limit;
+#                                        SETUP.bat unzips it)
+*.zip
+*.csv
+!reports/**/*.csv
+data/*
+!data/ssot.parquet
+!data/raw/
+data/raw/*
+!data/raw/asos.csv
+!data/raw/T_ONTIME_REPORTING.zip
+
+# Server logs
+*.log
+
+# Reference PDFs (papers and course material)
+*.pdf
+
+# Jupyter's automatic backup copies
+.ipynb_checkpoints/
+
+# Kept on this computer only (not needed to run the project)
+# Report, slides and other documents
+*.doc
+*.docx
+*.ppt
+*.pptx
+~$*
+# Course and research PDFs
+reference_material/
+# Old, more complex first prototype (still in git history under the tag original-prototype)
+old_version/
+# Personal viva notes
+VIVA_GUIDE.md
+# Java crash logs
+hs_err_pid*

@@ -1,0 +1,113 @@
+{
+  "H1_did": {
+    "beta3_minutes": 22.778541139468118,
+    "ci95": [
+      18.776713835255098,
+      26.780368443681137
+    ],
+    "p_value": 6.679789643024246e-29,
+    "beta1_TreatedHub": -1.0933738792162169,
+    "beta2_PostShock": 11.311406670348132,
+    "n_obs": 218003,
+    "r2": 0.05462439351364845,
+    "robustness_aircraft_day_fe": {
+      "beta3_minutes": 19.770262522260435,
+      "ci95": [
+        15.038777729226075,
+        24.501747315294793
+      ],
+      "p_value": 2.6207983639891824e-16,
+      "n_obs": 212024,
+      "spec": "aircraft-day FE + hour FE, clustered by aircraft"
+    },
+    "cell_means": {
+      "treated0_post0": {
+        "mean_arr_delay": -5.59,
+        "n": 35390
+      },
+      "treated0_post1": {
+        "mean_arr_delay": 21.49,
+        "n": 176052
+      },
+      "treated1_post0": {
+        "mean_arr_delay": -2.71,
+        "n": 1574
+      },
+      "treated1_post1": {
+        "mean_arr_delay": 48.07,
+        "n": 4987
+      }
+    },
+    "threshold_minutes": 25,
+    "supported": false,
+    "beta3_ci_lower_above_threshold": false
+  },
+  "H2_psm": {
+    "n_tight": 7988,
+    "n_adequate": 106824,
+    "n_matched_pairs": 7988,
+    "caliper_logit": 0.25221483445766285,
+    "late_aircraft_delay_tight": 17.495618427641464,
+    "late_aircraft_delay_matched_adequate": 4.356659989984977,
+    "effect_minutes": 13.138958437656488,
+    "reduction_pct": 75.09856534649924,
+    "reduction_pct_ci95_bootstrap": [
+      72.12817547720387,
+      77.65734621644458
+    ],
+    "paired_t_p_value": 1.3361587694694484e-152,
+    "max_smd_after": 0.08060874511968419,
+    "balance": {
+      "Prev_Flight_ArrDelay": {
+        "smd_before": 0.24437320936431803,
+        "smd_after": 0.01464991021799553
+      },
+      "DepHourLocal": {
+        "smd_before": 0.19075616345383514,
+        "smd_after": 0.06805088209591559
+      },
+      "Distance": {
+        "smd_before": 0.21665667550372733,
+        "smd_after": 0.006004482860792922
+      },
+      "DayOfWeek": {
+        "smd_before": 0.014913139151762796,
+        "smd_after": 0.005739597573933688
+      },
+      "tmpf": {
+        "smd_before": 0.23738697963470884,
+        "smd_after": 0.018085555904522845
+      },
+      "vsby": {
+        "smd_before": 0.027773826948171754,
+        "smd_after": 0.01189092321997764
+      },
+      "sknt": {
+        "smd_before": 0.07456775653414845,
+        "smd_after": 0.0015125892924947781
+      },
+      "p01i": {
+        "smd_before": 0.010247700394761038,
+        "smd_after": 0.019083851778705786
+      },
+      "gust": {
+        "smd_before": 0.09812612083287375,
+        "smd_after": 0.004839986963806236
+      },
+      "sky_cover": {
+        "smd_before": 0.022271312849586115,
+        "smd_after": 0.028905554893879273
+      },
+      "wx_severe": {
+        "smd_before": 0.02040767403680728,
+        "smd_after": 0.005348444325368828
+      },
+      "Leg_Number": {
+        "smd_before": 0.25683795582092417,
+        "smd_after": 0.08060874511968419
+      }
+    },
+    "threshold_pct": 25,
+    "supported": true
+  }
+}

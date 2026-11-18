@@ -1,0 +1,910 @@
+{
+  "lambda": 0.08,
+  "lag_hours": 4,
+  "hidden": 16,
+  "epochs": 2000,
+  "link_density": 1.0,
+  "edges": [
+    {
+      "source": "BOS",
+      "target": "ATL",
+      "weight": 0.2661037743091583
+    },
+    {
+      "source": "CLT",
+      "target": "ATL",
+      "weight": 0.3553262948989868
+    },
+    {
+      "source": "DEN",
+      "target": "ATL",
+      "weight": 0.2443854808807373
+    },
+    {
+      "source": "DFW",
+      "target": "ATL",
+      "weight": 0.1519903987646103
+    },
+    {
+      "source": "EWR",
+      "target": "ATL",
+      "weight": 0.2244659811258316
+    },
+    {
+      "source": "JFK",
+      "target": "ATL",
+      "weight": 0.10889501869678497
+    },
+    {
+      "source": "LAX",
+      "target": "ATL",
+      "weight": 0.12586642801761627
+    },
+    {
+      "source": "MIA",
+      "target": "ATL",
+      "weight": 0.28660523891448975
+    },
+    {
+      "source": "ORD",
+      "target": "ATL",
+      "weight": 0.19390031695365906
+    },
+    {
+      "source": "ATL",
+      "target": "BOS",
+      "weight": 0.3397518992424011
+    },
+    {
+      "source": "CLT",
+      "target": "BOS",
+      "weight": 0.3699193000793457
+    },
+    {
+      "source": "DEN",
+      "target": "BOS",
+      "weight": 0.19128194451332092
+    },
+    {
+      "source": "DFW",
+      "target": "BOS",
+      "weight": 0.205321803689003
+    },
+    {
+      "source": "EWR",
+      "target": "BOS",
+      "weight": 0.33496028184890747
+    },
+    {
+      "source": "JFK",
+      "target": "BOS",
+      "weight": 0.3045784533023834
+    },
+    {
+      "source": "LAX",
+      "target": "BOS",
+      "weight": 0.07632377743721008
+    },
+    {
+      "source": "MIA",
+      "target": "BOS",
+      "weight": 0.1205517128109932
+    },
+    {
+      "source": "ORD",
+      "target": "BOS",
+      "weight": 0.15570665895938873
+    },
+    {
+      "source": "ATL",
+      "target": "CLT",
+      "weight": 0.3450778126716614
+    },
+    {
+      "source": "BOS",
+      "target": "CLT",
+      "weight": 0.1905663013458252
+    },
+    {
+      "source": "DEN",
+      "target": "CLT",
+      "weight": 0.373995840549469
+    },
+    {
+      "source": "DFW",
+      "target": "CLT",
+      "weight": 0.3796352744102478
+    },
+    {
+      "source": "EWR",
+      "target": "CLT",
+      "weight": 0.3424832820892334
+    },
+    {
+      "source": "JFK",
+      "target": "CLT",
+      "weight": 0.12190866470336914
+    },
+    {
+      "source": "LAX",
+      "target": "CLT",
+      "weight": 0.2011517584323883
+    },
+    {
+      "source": "MIA",
+      "target": "CLT",
+      "weight": 0.35782456398010254
+    },
+    {
+      "source": "ORD",
+      "target": "CLT",
+      "weight": 0.17958012223243713
+    },
+    {
+      "source": "ATL",
+      "target": "DEN",
+      "weight": 0.3025495707988739
+    },
+    {
+      "source": "BOS",
+      "target": "DEN",
+      "weight": 0.3606465756893158
+    },
+    {
+      "source": "CLT",
+      "target": "DEN",
+      "weight": 0.304190993309021
+    },
+    {
+      "source": "DFW",
+      "target": "DEN",
+      "weight": 0.190180242061615
+    },
+    {
+      "source": "EWR",
+      "target": "DEN",
+      "weight": 0.41057878732681274
+    },
+    {
+      "source": "JFK",
+      "target": "DEN",
+      "weight": 0.21075034141540527
+    },
+    {
+      "source": "LAX",
+      "target": "DEN",
+      "weight": 0.1473020762205124
+    },
+    {
+      "source": "MIA",
+      "target": "DEN",
+      "weight": 0.2853621244430542
+    },
+    {
+      "source": "ORD",
+      "target": "DEN",
+      "weight": 0.1987479031085968
+    },
+    {
+      "source": "ATL",
+      "target": "DFW",
+      "weight": 0.35077598690986633
+    },
+    {
+      "source": "BOS",
+      "target": "DFW",
+      "weight": 0.2846595048904419
+    },
+    {
+      "source": "CLT",
+      "target": "DFW",
+      "weight": 0.42637670040130615
+    },
+    {
+      "source": "DEN",
+      "target": "DFW",
+      "weight": 0.2781113088130951
+    },
+    {
+      "source": "EWR",
+      "target": "DFW",
+      "weight": 0.2475818693637848
+    },
+    {
+      "source": "JFK",
+      "target": "DFW",
+      "weight": 0.12022219598293304
+    },
+    {
+      "source": "LAX",
+      "target": "DFW",
+      "weight": 0.2045794427394867
+    },
+    {
+      "source": "MIA",
+      "target": "DFW",
+      "weight": 0.29203522205352783
+    },
+    {
+      "source": "ORD",
+      "target": "DFW",
+      "weight": 0.46921488642692566
+    },
+    {
+      "source": "ATL",
+      "target": "EWR",
+      "weight": 0.25251996517181396
+    },
+    {
+      "source": "BOS",
+      "target": "EWR",
+      "weight": 0.14339709281921387
+    },
+    {
+      "source": "CLT",
+      "target": "EWR",
+      "weight": 0.33690884709358215
+    },
+    {
+      "source": "DEN",
+      "target": "EWR",
+      "weight": 0.1971193552017212
+    },
+    {
+      "source": "DFW",
+      "target": "EWR",
+      "weight": 0.04465889558196068
+    },
+    {
+      "source": "JFK",
+      "target": "EWR",
+      "weight": 0.14555460214614868
+    },
+    {
+      "source": "LAX",
+      "target": "EWR",
+      "weight": 0.23664620518684387
+    },
+    {
+      "source": "MIA",
+      "target": "EWR",
+      "weight": 0.09901437163352966
+    },
+    {
+      "source": "ORD",
+      "target": "EWR",
+      "weight": 0.18677154183387756
+    },
+    {
+      "source": "ATL",
+      "target": "JFK",
+      "weight": 0.210030660033226
+    },
+    {
+      "source": "BOS",
+      "target": "JFK",
+      "weight": 0.3614385426044464
+    },
+    {
+      "source": "CLT",
+      "target": "JFK",
+      "weight": 0.580549955368042
+    },
+    {
+      "source": "DEN",
+      "target": "JFK",
+      "weight": 0.4093284010887146
+    },
+    {
+      "source": "DFW",
+      "target": "JFK",
+      "weight": 0.3136597275733948
+    },
+    {
+      "source": "EWR",
+      "target": "JFK",
+      "weight": 0.5548500418663025
+    },
+    {
+      "source": "LAX",
+      "target": "JFK",
+      "weight": 0.09754343330860138
+    },
+    {
+      "source": "MIA",
+      "target": "JFK",
+      "weight": 0.4687305986881256
+    },
+    {
+      "source": "ORD",
+      "target": "JFK",
+      "weight": 0.1968562752008438
+    },
+    {
+      "source": "ATL",
+      "target": "LAX",
+      "weight": 0.42033880949020386
+    },
+    {
+      "source": "BOS",
+      "target": "LAX",
+      "weight": 0.12264508754014969
+    },
+    {
+      "source": "CLT",
+      "target": "LAX",
+      "weight": 0.18303273618221283
+    },
+    {
+      "source": "DEN",
+      "target": "LAX",
+      "weight": 0.400025337934494
+    },
+    {
+      "source": "DFW",
+      "target": "LAX",
+      "weight": 0.6438575983047485
+    },
+    {
+      "source": "EWR",
+      "target": "LAX",
+      "weight": 0.33845460414886475
+    },
+    {
+      "source": "JFK",
+      "target": "LAX",
+      "weight": 0.17718605697155
+    },
+    {
+      "source": "MIA",
+      "target": "LAX",
+      "weight": 0.20108172297477722
+    },
+    {
+      "source": "ORD",
+      "target": "LAX",
+      "weight": 0.3988068103790283
+    },
+    {
+      "source": "ATL",
+      "target": "MIA",
+      "weight": 0.2809463143348694
+    },
+    {
+      "source": "BOS",
+      "target": "MIA",
+      "weight": 0.23737624287605286
+    },
+    {
+      "source": "CLT",
+      "target": "MIA",
+      "weight": 0.38527703285217285
+    },
+    {
+      "source": "DEN",
+      "target": "MIA",
+      "weight": 0.45148786902427673
+    },
+    {
+      "source": "DFW",
+      "target": "MIA",
+      "weight": 0.2578679621219635
+    },
+    {
+      "source": "EWR",
+      "target": "MIA",
+      "weight": 0.329039603471756
+    },
+    {
+      "source": "JFK",
+      "target": "MIA",
+      "weight": 0.3390900790691376
+    },
+    {
+      "source": "LAX",
+      "target": "MIA",
+      "weight": 0.3448442220687866
+    },
+    {
+      "source": "ORD",
+      "target": "MIA",
+      "weight": 0.11590689420700073
+    },
+    {
+      "source": "ATL",
+      "target": "ORD",
+      "weight": 0.2759862542152405
+    },
+    {
+      "source": "BOS",
+      "target": "ORD",
+      "weight": 0.144392192363739
+    },
+    {
+      "source": "CLT",
+      "target": "ORD",
+      "weight": 0.06569033861160278
+    },
+    {
+      "source": "DEN",
+      "target": "ORD",
+      "weight": 0.06903955340385437
+    },
+    {
+      "source": "DFW",
+      "target": "ORD",
+      "weight": 0.31226906180381775
+    },
+    {
+      "source": "EWR",
+      "target": "ORD",
+      "weight": 0.11655791848897934
+    },
+    {
+      "source": "JFK",
+      "target": "ORD",
+      "weight": 0.2247789055109024
+    },
+    {
+      "source": "LAX",
+      "target": "ORD",
+      "weight": 0.17161498963832855
+    },
+    {
+      "source": "MIA",
+      "target": "ORD",
+      "weight": 0.08709179610013962
+    }
+  ],
+  "out_degree": {
+    "ATL": 9,
+    "BOS": 9,
+    "CLT": 9,
+    "DEN": 9,
+    "DFW": 9,
+    "EWR": 9,
+    "JFK": 9,
+    "LAX": 9,
+    "MIA": 9,
+    "ORD": 9
+  },
+  "in_degree": {
+    "ATL": 9,
+    "BOS": 9,
+    "CLT": 9,
+    "DEN": 9,
+    "DFW": 9,
+    "EWR": 9,
+    "JFK": 9,
+    "LAX": 9,
+    "MIA": 9,
+    "ORD": 9
+  },
+  "sweep": [
+    {
+      "lambda": 0.002,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 2.4623740712801614,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.988020420074463,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 2.2454171180725098,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 1.6965997219085693,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 2.843792200088501,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 1.6175297498703003,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 2.382885217666626,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.005,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 2.3399128119150796,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.802285671234131,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 2.1505424976348877,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 1.5627654790878296,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 2.7095842361450195,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 1.5425676107406616,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 2.271731376647949,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.01,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 2.19085959593455,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.6302754878997803,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 2.057788610458374,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 1.4313907623291016,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 2.5111429691314697,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 1.4987046718597412,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 2.015855073928833,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.02,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 2.0115226109822593,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.3790299892425537,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 1.935199499130249,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 1.265533685684204,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 2.356771230697632,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 1.314062237739563,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 1.818539023399353,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.04,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 1.800045092900594,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.3215837478637695,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 1.905313491821289,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 1.0822399854660034,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 1.8153988122940063,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 1.1041309833526611,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 1.571603536605835,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    },
+    {
+      "lambda": 0.08,
+      "density_delayed_only": 1.0,
+      "density_all_flights": 1.0,
+      "cv_mse": 1.5692276358604431,
+      "cv_mse_persistence": 1.4478195905685425,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_hours": 106,
+          "test_hours": 106,
+          "mse": 3.020045518875122,
+          "mse_persistence": 1.7900385856628418,
+          "mse_mean": 1.1788142919540405,
+          "density": 1.0
+        },
+        {
+          "fold": 2,
+          "train_hours": 212,
+          "test_hours": 106,
+          "mse": 1.769454836845398,
+          "mse_persistence": 1.341127634048462,
+          "mse_mean": 0.8840422034263611,
+          "density": 1.0
+        },
+        {
+          "fold": 3,
+          "train_hours": 318,
+          "test_hours": 106,
+          "mse": 0.9433886408805847,
+          "mse_persistence": 1.1453362703323364,
+          "mse_mean": 0.9122854471206665,
+          "density": 1.0
+        },
+        {
+          "fold": 4,
+          "train_hours": 424,
+          "test_hours": 106,
+          "mse": 1.5099931955337524,
+          "mse_persistence": 1.8372812271118164,
+          "mse_mean": 1.1643729209899902,
+          "density": 1.0
+        },
+        {
+          "fold": 5,
+          "train_hours": 530,
+          "test_hours": 105,
+          "mse": 0.9884670376777649,
+          "mse_persistence": 1.335182547569275,
+          "mse_mean": 0.8600512146949768,
+          "density": 1.0
+        },
+        {
+          "fold": 6,
+          "train_hours": 635,
+          "test_hours": 105,
+          "mse": 1.1840165853500366,
+          "mse_persistence": 1.2379512786865234,
+          "mse_mean": 1.0405306816101074,
+          "density": 1.0
+        }
+      ]
+    }
+  ],
+  "paper_benchmark": {
+    "link_density_europe": 0.03,
+    "link_density_china": 0.13
+  },
+  "note": "airports = 10 US hubs; July 2026; hourly mean arrival delay of delayed flights",
+  "hourly_delay_stats": {
+    "ATL": {
+      "mean": 47.97684159505453,
+      "std": 38.889822955885336
+    },
+    "BOS": {
+      "mean": 48.55989769332585,
+      "std": 48.31303580128299
+    },
+    "CLT": {
+      "mean": 53.06301253729736,
+      "std": 59.69282835592168
+    },
+    "DEN": {
+      "mean": 43.58064233012928,
+      "std": 38.04183656712984
+    },
+    "DFW": {
+      "mean": 60.87843268935739,
+      "std": 58.90759120630818
+    },
+    "EWR": {
+      "mean": 64.66832358914652,
+      "std": 93.1019956188617
+    },
+    "JFK": {
+      "mean": 61.334322135157,
+      "std": 93.90497486181215
+    },
+    "LAX": {
+      "mean": 35.864589470218526,
+      "std": 41.874095903277876
+    },
+    "MIA": {
+      "mean": 50.386540684299376,
+      "std": 75.68784059066195
+    },
+    "ORD": {
+      "mean": 60.140220765394695,
+      "std": 69.57994940795464
+    }
+  }
+}

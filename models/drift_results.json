@@ -1,0 +1,381 @@
+{
+  "clear_holdout": {
+    "auc": 0.8449226337141726,
+    "accuracy": 0.8133719031400177,
+    "brier": 0.13512070588057631,
+    "n": 42866,
+    "delay_rate": 0.3327345681892409,
+    "days": [
+      5,
+      11,
+      12,
+      17,
+      19,
+      26,
+      29
+    ]
+  },
+  "storm": {
+    "auc": 0.8402847719909925,
+    "accuracy": 0.8019732802608456,
+    "brier": 0.14121780982909093,
+    "n": 47231,
+    "delay_rate": 0.3462768097224281,
+    "days": [
+      2,
+      3,
+      6,
+      16,
+      18,
+      23,
+      27,
+      28
+    ]
+  },
+  "peak_unseen": {
+    "auc": 0.8352603143776425,
+    "accuracy": 0.8162031438935913,
+    "brier": 0.13410041232411424,
+    "n": 25637,
+    "delay_rate": 0.3198112103600265,
+    "days": [
+      16,
+      17,
+      23,
+      26
+    ]
+  },
+  "auc_drop_storm_vs_clear": 0.004637861723180148,
+  "accuracy_drop_storm_vs_clear": 0.011398622879172149,
+  "auc_drop_peak_unseen_vs_clear": 0.009662319336530167,
+  "accuracy_drop_peak_unseen_vs_clear": -0.0028312407535735495,
+  "evidently_drifted_columns": {
+    "count": 5.0,
+    "share": 0.19230769230769232
+  },
+  "evidently_column_drift_scores": [
+    {
+      "column": "DepHourLocal",
+      "drift_score": 0.03622988241826055
+    },
+    {
+      "column": "DayOfWeek",
+      "drift_score": 1.8718020924561702
+    },
+    {
+      "column": "Distance",
+      "drift_score": 0.005803725867759285
+    },
+    {
+      "column": "CRSElapsedTime",
+      "drift_score": 0.0026300105774259928
+    },
+    {
+      "column": "Leg_Number",
+      "drift_score": 0.020397578427720227
+    },
+    {
+      "column": "Is_First_Leg",
+      "drift_score": 0.0033638749605808226
+    },
+    {
+      "column": "Prev_Flight_ArrDelay",
+      "drift_score": 0.021463258917187502
+    },
+    {
+      "column": "Turnaround_Buffer_Mins",
+      "drift_score": 0.024805040357882273
+    },
+    {
+      "column": "Negative_Sched_Buffer",
+      "drift_score": 0.0014217626146823836
+    },
+    {
+      "column": "Rotation_Chain_OK",
+      "drift_score": 0.0024420574868533407
+    },
+    {
+      "column": "Dest_Is_Hub",
+      "drift_score": 0.0013185380857901189
+    },
+    {
+      "column": "tmpf",
+      "drift_score": 0.08621313344454923
+    },
+    {
+      "column": "dwpf",
+      "drift_score": 0.08898188889156308
+    },
+    {
+      "column": "relh",
+      "drift_score": 0.055205005158906105
+    },
+    {
+      "column": "drct",
+      "drift_score": 0.048928752584232765
+    },
+    {
+      "column": "sknt",
+      "drift_score": 0.09485658660491976
+    },
+    {
+      "column": "p01i",
+      "drift_score": 0.25770937550002476
+    },
+    {
+      "column": "alti",
+      "drift_score": 0.14573009946997614
+    },
+    {
+      "column": "vsby",
+      "drift_score": 0.24143863797502896
+    },
+    {
+      "column": "gust",
+      "drift_score": 0.10721825432011384
+    },
+    {
+      "column": "sky_cover",
+      "drift_score": 0.05670553088580594
+    },
+    {
+      "column": "wx_severe",
+      "drift_score": 0.08771340102178328
+    },
+    {
+      "column": "pred_proba",
+      "drift_score": 0.06277716322632629
+    },
+    {
+      "column": "Origin",
+      "drift_score": 0.015766735291405848
+    },
+    {
+      "column": "Dest",
+      "drift_score": 0.016660378811114367
+    },
+    {
+      "column": "Reporting_Airline",
+      "drift_score": 0.01263017926312804
+    }
+  ],
+  "day_classes": [
+    {
+      "DayOfMonth": 1,
+      "severe_share": 0.012481524059779932,
+      "flights": 6089,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 2,
+      "severe_share": 0.034163473818646234,
+      "flights": 6264,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 3,
+      "severe_share": 0.052121212121212124,
+      "flights": 5775,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 4,
+      "severe_share": 0.030035335689045935,
+      "flights": 4528,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 5,
+      "severe_share": 0.020632279534109815,
+      "flights": 6010,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 6,
+      "severe_share": 0.045819014891179836,
+      "flights": 6111,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 7,
+      "severe_share": 0.02357465306804882,
+      "flights": 5981,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 8,
+      "severe_share": 0.0,
+      "flights": 6116,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 9,
+      "severe_share": 0.01640649888499522,
+      "flights": 6278,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 10,
+      "severe_share": 0.022436403855269394,
+      "flights": 6329,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 11,
+      "severe_share": 0.0,
+      "flights": 5794,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 12,
+      "severe_share": 0.03221153846153846,
+      "flights": 6240,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 13,
+      "severe_share": 0.018472135253600502,
+      "flights": 6388,
+      "storm": false,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 14,
+      "severe_share": 0.03285924472780775,
+      "flights": 6117,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 15,
+      "severe_share": 0.026619055348157766,
+      "flights": 6161,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 16,
+      "severe_share": 0.19518674792936397,
+      "flights": 6399,
+      "storm": true,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 17,
+      "severe_share": 0.02133956386292835,
+      "flights": 6420,
+      "storm": false,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 18,
+      "severe_share": 0.03854431618078654,
+      "flights": 5111,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 19,
+      "severe_share": 0.018459473065950662,
+      "flights": 5959,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 20,
+      "severe_share": 0.0014260814450958643,
+      "flights": 6311,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 21,
+      "severe_share": 0.008299520472150499,
+      "flights": 5422,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 22,
+      "severe_share": 0.03097052003974826,
+      "flights": 6038,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 23,
+      "severe_share": 0.06130387428037965,
+      "flights": 6427,
+      "storm": true,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 24,
+      "severe_share": 0.0,
+      "flights": 6444,
+      "storm": false,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 25,
+      "severe_share": 0.03112175102599179,
+      "flights": 5848,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 26,
+      "severe_share": 0.0015647003598810829,
+      "flights": 6391,
+      "storm": false,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 27,
+      "severe_share": 0.04236401673640167,
+      "flights": 5736,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 28,
+      "severe_share": 0.04105029585798817,
+      "flights": 5408,
+      "storm": true,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 29,
+      "severe_share": 0.02825512227362855,
+      "flights": 6052,
+      "storm": false,
+      "peak": false
+    },
+    {
+      "DayOfMonth": 30,
+      "severe_share": 0.006539000467071462,
+      "flights": 6423,
+      "storm": false,
+      "peak": true
+    },
+    {
+      "DayOfMonth": 31,
+      "severe_share": 0.0,
+      "flights": 6420,
+      "storm": false,
+      "peak": true
+    }
+  ]
+}
